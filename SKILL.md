@@ -147,4 +147,4 @@ La lengua española admite más subordinación y más adverbios que el inglés s
 
 ---
 
-*Basado en stop-slop de Hardik Pandya (MIT) — Versión en español con extensiones originales por Lucas Toledo / Growlab. Licencia MIT.*
+*Basado en [stop-slop](https://github.com/hardikpandya/stop-slop) de Hardik Pandya (MIT) — Versión en español con extensiones originales por [Lucas Toledo](https://www.instagram.com/eltiolucas.eth). Licencia MIT.*
