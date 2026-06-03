@@ -23,15 +23,9 @@
 
 ## ¿Qué es esto?
 
-Los modelos de lenguaje escriben en español con patrones estadísticamente predecibles.
+Los modelos de lenguaje en español usan **"fundamental"** y **"robusto"** con una frecuencia estadísticamente anormal, abren párrafos con *"Es importante destacar que..."*, terminan artículos con aforismos genéricos y construyen contrastes del tipo *"No se trata de X, sino de Y"* entre **3 y 5 veces más** que cualquier escritor humano. El texto fluye, pero no dice nada verificable. Podría aplicarse a cualquier industria, empresa o argumento sin cambiar una palabra.
 
-Usan **"fundamental"** y **"robusto"** con una frecuencia antinatural. Abren párrafos con *"Es importante destacar que..."*. Terminan artículos con aforismos genéricos. Construyen contrastes del tipo *"No se trata de X, sino de Y"* entre **3 y 5 veces más** que cualquier escritor humano.
-
-El resultado no es texto incorrecto. Es texto **homogéneo**. Texto que suena fluido pero no dice nada verificable. Texto que podría aplicarse a cualquier industria, empresa o argumento.
-
-A eso le llamamos **basura de IA** (*slop*).
-
-Este repositorio es un sistema para identificarla y eliminarla — en español, con los patrones específicos del castellano.
+A eso le llamamos **basura de IA** (*slop*). Este repositorio cataloga sus patrones en español y enseña a eliminarlos.
 
 ---
 
@@ -59,14 +53,6 @@ Copia `SKILL.md` en tu proyecto o en `.claude/skills/`. Luego úsalo en tu promp
 Revisa este texto con la skill anti-texto-basura y dame diagnóstico + versión editada.
 ```
 
-### Como referencia manual
-
-1. Abre tu texto y busca patrones en [`referencias/frases.md`](./referencias/frases.md)
-2. Revisa estructuras problemáticas en [`referencias/estructuras.md`](./referencias/estructuras.md)
-3. Haz Ctrl+F con palabras de [`referencias/vocabulario.md`](./referencias/vocabulario.md)
-4. Reescribe siguiendo los modelos de [`referencias/ejemplos.md`](./referencias/ejemplos.md)
-5. Evalúa con el sistema de puntuación de [`SKILL.md`](./SKILL.md)
-
 ### Regla rápida del 35/50
 
 El sistema de evaluación puntúa de 1 a 10 en cinco dimensiones: **dirección, ritmo, confianza, autenticidad y densidad**.
@@ -87,20 +73,12 @@ El sistema de evaluación puntúa de 1 a 10 en cinco dimensiones: **dirección, 
 | Idioma | Inglés | Español |
 | Frases catalogadas | ~65 | 100+ |
 | Categorías de frases | 5 | 8 |
-| Categoría de vocabulario inflado | ✗ | ✅ con tabla "pregúntate" |
-| Trampas específicas del idioma | ✗ | ✅ el español oculta mejor el slop |
-| Epanórtosis documentada con dato | Mencionada | ✅ explicada (3-5x más en IA) |
-| Regla de coocurrencia | ✗ | ✅ no es una palabra, es la acumulación |
+| Categoría de vocabulario inflado | ✗ | ✅ tabla con columna "pregúntate" |
+| Trampas específicas del idioma | ✗ | ✅ el español admite más subordinación y oculta mejor el slop |
+| Epanórtosis documentada con dato | Mencionada | ✅ explicada con frecuencia estadística (3-5x más en IA) |
+| Regla de coocurrencia | ✗ | ✅ detecta acumulación de términos, no palabras aisladas |
 | Ejemplos antes/después | 5 | 10 en contextos hispanohablantes |
 | Frases de auto-declaración de IA | ✗ | ✅ "¡Excelente pregunta!", "Como modelo de IA..." |
-
----
-
-## El patrón que más delata
-
-La **epanórtosis enfática** — la construcción *"No es X, sino Y"* — aparece en textos de IA con una frecuencia 3 a 5 veces superior a la escritura humana (datos: Filippo Lubrano, 2024).
-
-Un solo uso puede ser elegante. Tres en el mismo artículo revelan el molde.
 
 ---
 
@@ -109,9 +87,7 @@ Un solo uso puede ser elegante. Tres en el mismo artículo revelan el molde.
 ¿Encontraste un patrón que falta? ¿Tienes un ejemplo antes/después que ilustra bien el problema?
 
 1. Abre un issue describiendo el patrón
-2. O hace un PR directo a la carpeta `referencias/`
-
-Cada archivo tiene una estructura clara — es fácil añadir sin romper la coherencia.
+2. O abre un PR directo a la carpeta `referencias/`
 
 ---
 
